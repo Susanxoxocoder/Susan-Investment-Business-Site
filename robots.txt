@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scfdinvestment.com/sitemap.xml
